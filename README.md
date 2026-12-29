@@ -84,7 +84,7 @@ Projekt otwierasz w IntelliJ jako projekt Maven: `pom.xml` w katalogu głównym 
 
 - Zmieniasz kod w `src/main` ćwiczenia (w 01 i 02 także `pom.xml`, bo to ćwiczenia z Mavena). Nie zmieniaj testów (`src/test`), `check.sh` ani `scripts/`.
 - Wymagania z `ZADANIE.md` są częścią zadania (np. „nie zmieniaj encji”, „bez `EAGER`”).
-- Zanim cokolwiek zmienisz, **wyjaśnij sobie, dlaczego to nie działa**: która reguła z teorii jest złamana. Poprawka „na próbę” (dopisywanie adnotacji, aż test przejdzie) niczego nie uczy, a na omówieniu padnie pytanie „dlaczego”.
+- Zanim cokolwiek zmienisz, **wyjaśnij sobie, dlaczego to nie działa**: która reguła z teorii jest złamana. Poprawka „na próbę” (dopisywanie adnotacji, aż test przejdzie) niczego nie uczy.
 - Czytaj komunikaty do końca: w Springu prawdziwa przyczyna jest w ostatnim `Caused by`.
 - Patrz na SQL w logu. W JPA „działa” nie znaczy „działa dobrze”.
 - Po każdym ćwiczeniu odpowiedz na pytania dodatkowe z `ZADANIE.md`.
